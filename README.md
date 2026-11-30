@@ -2,6 +2,8 @@
 
 This repository contains my coursework for the [IBM Data Science Professional Certificate](https://www.coursera.org/professional-certificates/ibm-data-science) on Coursera: hands-on labs, graded assignments and final projects. Each folder starts with the number of the course in the certificate, so every file can be traced back to the course and module it belongs to.
 
+Courses 1, 3, 4, 6, 11 and 12 are not included because they did not have projects.
+
 ## Contents
 
 ### Course 2: Essential Tools for Data Scientists: Git, Jupyter & More
